@@ -121,7 +121,7 @@ Exported from the Vivado 2026.1 project made by `scripts/create_project.tcl`, as
 1. Clone this repo.
 2. In Vivado: **Settings → IP → Repository → +** and add the cloned folder (it contains `component.xml`). From Tcl:
    ```tcl
-   set_property ip_repo_paths /path/to/foc_motor_control [current_project]
+   set_property ip_repo_paths /path/to/foc-current-loop-ip [current_project]
    update_ip_catalog
    ```
 3. Add **FOC Motor Control** from the IP catalog or the block design. Connect `s_axis`/`m_axis` and `aclk`/`aresetn` as usual. The control inputs are plain ports.
